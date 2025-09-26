@@ -34,13 +34,13 @@ const InventoryForm = ({
     unit: item?.unit || "kg",
   });
 
- const createMutation = useMutation({
-  mutationFn: inventoryApi.add,
-  onSuccess: () => {
-    onSuccess();
-    onClose();
-  },
-});
+  const createMutation = useMutation({
+    mutationFn: inventoryApi.add,
+    onSuccess: () => {
+      onSuccess();
+      onClose();
+    },
+  });
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -532,6 +532,7 @@ export default function Inventory() {
           </div>
         </div>
       </div>
+
 
       {/* Inventory Table */}
       <div className="bg-white shadow-sm rounded-lg overflow-hidden">
